@@ -22,27 +22,10 @@
 
 > 🔒 Both repositories are private while in development. Links coming with the public launch.
 
-### 🦷 painel-bots — WhatsApp assistant + management panel for small businesses
-
-Clinics and small businesses lose appointments every night when patients message on WhatsApp after hours. **painel-bots** answers them 24/7 and hands the front desk a ready-to-work queue in the morning.
-
-- **AI bot on WhatsApp** (n8n + LLM with fallback model): answers questions about services, prices and opening hours from each business's own data, books evaluations and flags leads that need a human callback.
-- **Multi-tenant admin panel**: schedule and availability, kanban of appointments, live chat with takeover, customers and pre-registrations (LGPD-aware: no health data, masked CPF), pricing and quotes, payments and cash flow, commissions, reports with COGS and margins, inventory.
-- **Next with AI**: an **MCP** server so the business owner can query and operate the panel from their own AI assistant, and **Jev** to classify conversations and prioritize leads.
-- **Engineering**: 50+ features specified and audited spec-driven, a constitution of 40+ architecture principles enforced by guardrail scripts on pre-push and CI.
-
-`Node.js` `TypeScript` `Express 5` `Prisma 7` `PostgreSQL` `React 19` `Tailwind 4` `n8n` `WhatsApp Cloud API` `Docker` `Vitest` `Cloudflare`
-
-### 🥗 FaseFit — diet and body tracking focused on your phase (cut / bulk)
-
-A food and body tracker in the spirit of MyFitnessPal, built around the current **phase**, daily adherence and body evolution — where logging is just **talking to an AI**.
-
-- **AI food logging**: describe (or photograph) what you ate; a model extracts the foods, matches them against your food bank and the **TACO** table, and drops everything into a **review queue** — nothing is saved until you approve.
-- **One agent, four channels**: your own AI (copy-paste prompt), chat on the site, **WhatsApp** (text, audio or photo throughout the day) and **MCP**, so Claude or ChatGPT can log meals and answer *"how much protein is left today?"* or *"how was my week?"*.
-- **Insights with Jev**: code detects patterns (e.g. *"Tuesdays cost you 380 kcal"*), **Jev** decides if it matters and the likely cause, and templates write the message — no number is ever invented by the AI.
-- **Under the hood**: calculated TDEE, activities and micronutrients, meal plans and shopping lists, heatmap of green days, automatic day closing, pure business rules with tests.
-
-`TypeScript` `Fastify` `Prisma` `PostgreSQL` `Zod` `React` `Vite` `TanStack Query` `MCP` `Claude API` `n8n` `WhatsApp`
+| Project | What it is | Stack |
+|---|---|---|
+| 🦷 **painel-bots** | **WhatsApp assistant + management panel for small businesses.** Answers patients 24/7 on WhatsApp (n8n + LLM with fallback model) from each business's own data, books evaluations and flags leads for a human callback. Multi-tenant panel with schedule, appointment kanban, live chat, customers (LGPD-aware), quotes, payments, commissions, reports with margins and inventory. Next: **MCP** server for the owner's own AI and **Jev** to classify conversations. 50+ features built spec-driven, with 40+ architecture principles enforced by guardrails on pre-push and CI. | Node.js · TypeScript · Express 5 · Prisma 7 · PostgreSQL · React 19 · Tailwind 4 · n8n · WhatsApp Cloud API · Docker · Vitest |
+| 🥗 **FaseFit** | **Diet and body tracker focused on your phase (cut / bulk).** Log meals by talking to an AI: it extracts the foods, matches them against your food bank and the TACO table, and sends everything to a review queue. One agent, four channels: your own AI, chat on the site, **WhatsApp** (text, audio or photo) and **MCP**, so Claude or ChatGPT can log meals and answer *"how was my week?"*. Insights with **Jev**: code detects patterns, Jev judges relevance and cause, and no number is invented by the AI. | TypeScript · Fastify · Prisma · PostgreSQL · Zod · React · Vite · TanStack Query · MCP · Claude API · n8n |
 
 ## Tech stack
 
