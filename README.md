@@ -8,19 +8,41 @@
 
 ## What I'm working on
 
+- **Building my own company, [Opecode](https://opecode.com.br/)**: two AI-first products, specified, built, tested and audited with **Claude Code** as my main engineering partner, using spec-driven development (specs, architecture principles and acceptance criteria checked mechanically against the code). Both are private for now and launching on the web soon.
+- **AI inside the products, not just in the workflow**: conversational agents on WhatsApp and in the web app, **MCP** servers so users can plug in their own AI (Claude, ChatGPT, Gemini), and **Jev** for fast, typed decisions on top of the data.
 - **Conversational applications for large companies** (healthcare, corporate benefits, fitness) on the **Blip** platform: chatbot flows, Script V2 (JavaScript), and their integrations with REST APIs, CRMs and internal systems.
 - **Backend services and integrations** in **Node.js, TypeScript and Firebase**, plus maintenance of **C#/.NET** APIs running on client infrastructure.
-- **AI engineering for developer workflows**: agent instructions, skills and guardrailed tooling that let an LLM agent specify, build, audit and document chatbot flows — see [`blip-sdd`](https://github.com/Matheuspgonsalves/blip-sdd).
-- **Data structures & algorithms** in TypeScript, from scratch, with tests.
 
-## Featured projects
+## Featured projects — Opecode
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**blip-sdd**](https://github.com/Matheuspgonsalves/blip-sdd) | Agent kit for **Spec-Driven Development** of Blip chatbots. A single LLM agent routes requests to 10 skills (spec → design → tasks → flow JSON, troubleshooting, test checklists, daily reports, read-only API queries). Includes guardrail scripts: mechanical JSON audit, safe-save with backup/rollback and block-loss protection, a read-only API client, and a pre-commit hook that blocks leaked credentials. | Node.js · AI agents (Antigravity/Gemini) · Markdown specs · Git hooks |
-| [**tasks_manager_backend**](https://github.com/Matheuspgonsalves/tasks_manager_backend) | REST API for users and tasks with authentication and validation. | Node.js · TypeScript · Express · Prisma · PostgreSQL · Supabase Auth |
-| [**DSA**](https://github.com/Matheuspgonsalves/DSA) | Data structures and algorithms implemented from scratch, each in an isolated, tested project. | TypeScript |
-| [**my-leetcode-solved-problems**](https://github.com/Matheuspgonsalves/my-leetcode-solved-problems) | My LeetCode solutions. | TypeScript |
+[**Opecode**](https://opecode.com.br/) is the company I'm building: software for small businesses and everyday life, with AI at the core. painel-bots and FaseFit are its first two products.
+
+[![Opecode](https://img.shields.io/badge/Site-opecode.com.br-111111?style=for-the-badge)](https://opecode.com.br/)
+[![Instagram](https://img.shields.io/badge/Instagram-@opecode.app-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/opecode.app/)
+
+> 🔒 Both repositories are private while in development. Links coming with the public launch.
+
+### 🦷 painel-bots — WhatsApp assistant + management panel for small businesses
+
+Clinics and small businesses lose appointments every night when patients message on WhatsApp after hours. **painel-bots** answers them 24/7 and hands the front desk a ready-to-work queue in the morning.
+
+- **AI bot on WhatsApp** (n8n + LLM with fallback model): answers questions about services, prices and opening hours from each business's own data, books evaluations and flags leads that need a human callback.
+- **Multi-tenant admin panel**: schedule and availability, kanban of appointments, live chat with takeover, customers and pre-registrations (LGPD-aware: no health data, masked CPF), pricing and quotes, payments and cash flow, commissions, reports with COGS and margins, inventory.
+- **Next with AI**: an **MCP** server so the business owner can query and operate the panel from their own AI assistant, and **Jev** to classify conversations and prioritize leads.
+- **Engineering**: 50+ features specified and audited spec-driven, a constitution of 40+ architecture principles enforced by guardrail scripts on pre-push and CI.
+
+`Node.js` `TypeScript` `Express 5` `Prisma 7` `PostgreSQL` `React 19` `Tailwind 4` `n8n` `WhatsApp Cloud API` `Docker` `Vitest` `Cloudflare`
+
+### 🥗 FaseFit — diet and body tracking focused on your phase (cut / bulk)
+
+A food and body tracker in the spirit of MyFitnessPal, built around the current **phase**, daily adherence and body evolution — where logging is just **talking to an AI**.
+
+- **AI food logging**: describe (or photograph) what you ate; a model extracts the foods, matches them against your food bank and the **TACO** table, and drops everything into a **review queue** — nothing is saved until you approve.
+- **One agent, four channels**: your own AI (copy-paste prompt), chat on the site, **WhatsApp** (text, audio or photo throughout the day) and **MCP**, so Claude or ChatGPT can log meals and answer *"how much protein is left today?"* or *"how was my week?"*.
+- **Insights with Jev**: code detects patterns (e.g. *"Tuesdays cost you 380 kcal"*), **Jev** decides if it matters and the likely cause, and templates write the message — no number is ever invented by the AI.
+- **Under the hood**: calculated TDEE, activities and micronutrients, meal plans and shopping lists, heatmap of green days, automatic day closing, pure business rules with tests.
+
+`TypeScript` `Fastify` `Prisma` `PostgreSQL` `Zod` `React` `Vite` `TanStack Query` `MCP` `Claude API` `n8n` `WhatsApp`
 
 ## Tech stack
 
@@ -54,6 +76,8 @@
 **AI & conversational**<br>
 ![Blip](https://img.shields.io/badge/Blip-Chatbots-1968F0?style=for-the-badge)
 ![LLM Agents](https://img.shields.io/badge/LLM-Agents_%26_Skills-6E40C9?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-111111?style=for-the-badge)
 ![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven-Development-0A7E8C?style=for-the-badge)
 ![WhatsApp Flows](https://img.shields.io/badge/WhatsApp-Flows-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
@@ -70,6 +94,8 @@ Portuguese (native) · English (intermediate)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheuspereiragonsalves/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-matheuspg.com.br-111111?style=for-the-badge)](https://matheuspg.com.br/)
+[![Opecode](https://img.shields.io/badge/Opecode-opecode.com.br-111111?style=for-the-badge)](https://opecode.com.br/)
+[![Instagram](https://img.shields.io/badge/Instagram-@opecode.app-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/opecode.app/)
 [![LeetCode user MatheusPg](https://img.shields.io/badge/dynamic/json?style=for-the-badge&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2FMatheusPg&logo=leetcode&logoColor=yellow)](https://leetcode.com/MatheusPg/)
 
 ## Stats
