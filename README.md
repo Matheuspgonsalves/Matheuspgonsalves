@@ -1,6 +1,6 @@
 <h1>Hi, I'm Matheus 👋</h1>
 
-**Backend developer** building APIs, integrations and conversational applications with **Node.js and TypeScript** — and designing **AI agent workflows** that make that work faster and safer.
+**Backend developer** building APIs, integrations and conversational applications with **Node.js and TypeScript**, and designing **AI agent workflows** that make that work faster and safer.
 
 📍 Rio de Janeiro, Brazil · 🎓 Computer Science @ Centro Universitário UNA 2027
 
@@ -13,7 +13,7 @@
 - **Conversational applications for large companies** (healthcare, corporate benefits, fitness) on the **Blip** platform: chatbot flows, Script V2 (JavaScript), and their integrations with REST APIs, CRMs and internal systems.
 - **Backend services and integrations** in **Node.js, TypeScript and Firebase**, plus maintenance of **C#/.NET** APIs running on client infrastructure.
 
-## Featured projects — Opecode
+## Featured projects at Opecode
 
 > 🔒 The painel-bots and FaseFit repositories are private while in development. Links coming with the public launch.
 
@@ -62,8 +62,8 @@
 
 ## Highlights
 
-- 🏆 Winner — Hackathon Startup da Quebrada (2024)
-- 👨‍🏫 Programming Logic instructor — IFMG
+- 🏆 Winner of Hackathon Startup da Quebrada (2024)
+- 👨‍🏫 Programming Logic instructor at IFMG
 
 ## Languages
 
